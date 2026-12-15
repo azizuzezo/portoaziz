@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "Customer Experience",
     "CRM",
     "Systems Analyst",
-    "AI Application Developer",
+    "Forward Deployed Engineer",
     "Skor Technologies",
     "Teman Kereta",
   ],

@@ -7,8 +7,8 @@ export const person = {
   chineseName: "王毅成",
   shortName: "Aziz",
   initials: "AA",
-  title: "Customer Experience · AI Application Developer",
-  headline: "Customer Experience | AI Application Developer",
+  title: "Customer Experience · Forward Deployed Engineer",
+  headline: "Customer Experience | Forward Deployed Engineer",
   location: "Kota Bogor, Jawa Barat, Indonesia",
   email: "hi@aziz.ai.id",
   linkedin: "https://www.linkedin.com/in/abdazizs",
@@ -274,7 +274,7 @@ export type ExperienceEntry = {
 export const experience: ExperienceEntry[] = [
   {
     id: "skor-cx",
-    role: "Customer Experience | AI Application Developer",
+    role: "Customer Experience | Forward Deployed Engineer",
     company: "Skor Technologies",
     place: "Jakarta",
     period: "Jun 2026 – Present",

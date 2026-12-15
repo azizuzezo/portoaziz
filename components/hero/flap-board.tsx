@@ -9,7 +9,7 @@ const WIDTH = 20;
 // Rows the board cycles through under the name. All facts from the CV.
 const LINES = [
   "CUSTOMER EXPERIENCE",
-  "AI APPLICATION DEV",
+  "FORWARD DEPLOYED ENG",
   `IN CX SINCE ${earlierRoles.period.slice(0, 4)}`,
   "BOGOR · INDONESIA",
 ];
