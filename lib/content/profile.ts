@@ -34,6 +34,7 @@ export type Project = {
   tagline: string;
   description: string;
   points?: string[];
+  /** Public products only. Internal Skor tools show screenshots, never an address. */
   url?: string;
   urlLabel?: string;
   image: Image;
@@ -49,13 +50,11 @@ export const featuredCase = {
   name: "Skorcard CS Tools Portal",
   org: "Skor Technologies",
   status: "In daily use",
-  url: "https://sc-cs-portal.skorcard.app",
-  urlLabel: "sc-cs-portal.skorcard.app (sign-in required)",
   image: { src: "/images/ai-projects/skorcard-cs-portal-2026-11.jpg", w: 2400, h: 1226 },
   // SC Desk and SL Desk: the Skorcard and Skorlife ticketing desks inside the portal.
   // Requester names, emails and subjects are blurred.
   gallery: [
-    { src: "/images/ai-projects/skorcard-cs-portal-sc-desk-2026-11.jpg", w: 2400, h: 1226 },
+    { src: "/images/ai-projects/skorcard-cs-portal-sc-desk-2026-12.jpg", w: 2400, h: 1226 },
     { src: "/images/ai-projects/skorcard-cs-portal-sl-desk-2026-11.jpg", w: 2400, h: 1226 },
   ],
   imageNote: "SC Desk and SL Desk ticket queues: customer names, emails and subjects are blurred.",
@@ -92,8 +91,6 @@ export const projects: Project[] = [
     tagline: "Agent and admin console for the Skorcard chatbot",
     description:
       "Agents pick up chats the bot can't resolve, claim or reassign sessions, and see the customer's card, billing and risk details next to the conversation. They can also raise a ticket without leaving the chat.",
-    url: "https://cs.skorcard.app",
-    urlLabel: "cs.skorcard.app (sign-in required)",
     image: { src: "/images/ai-projects/skorcard-chatbot-2026-11.jpg", w: 2000, h: 997 },
     imageAlt: "Skorcard agent dashboard with a session queue, conversation and customer panel",
     imageNote: "Customer names, IDs and financial details are blurred.",
@@ -118,8 +115,6 @@ export const projects: Project[] = [
     tagline: "Team chat under the same login",
     description:
       "Channels and direct messages for the Skorcard and Skorlife team, using their CS Portal accounts, so case discussions stay next to the tools instead of in personal chat apps.",
-    url: "https://sc-cs-portal.skorcard.app/skorchat",
-    urlLabel: "sc-cs-portal.skorcard.app/skorchat (sign-in required)",
     image: { src: "/images/ai-projects/skorchat-2026-11.jpg", w: 2000, h: 1024 },
     imageAlt: "Skor Chat with channels and direct messages in the sidebar",
   },
@@ -130,16 +125,66 @@ export const projects: Project[] = [
     status: "On Google Play",
     tagline: "A free, ad-free companion for KRL Jabodetabek commuters",
     description:
-      "Born from five years of working on the Commuter Line. It sounds an alarm two stations before your stop, shows routes and fares, and tracks trains in real time using anonymous GPS data from passengers.",
+      "Born from five years of working on the Commuter Line. It wakes you two stations before your stop, even without internet, and shows where each train is right now using anonymous GPS data from passengers.",
     points: [
       "Schedules from official GTFS open data",
-      "Community forum for crowd reports",
+      "Share a trip by link, so someone at home can follow it",
+      "Tanya Teman, an AI assistant for routes, schedules and train positions",
       "An independent app, not affiliated with KAI Commuter",
     ],
     url: "https://play.google.com/store/apps/details?id=id.temankereta.teman_kereta",
     urlLabel: "Google Play",
-    image: { src: "/images/ai-projects/temankereta-2026-11.jpg", w: 2000, h: 1250 },
-    imageAlt: "Three Teman Kereta screens: home, active trip countdown and the station list",
+    image: { src: "/images/ai-projects/temankereta-2026-12.jpg", w: 2000, h: 1250 },
+    gallery: [
+      { src: "/images/ai-projects/temankereta-2026-12-g1.jpg", w: 2000, h: 1250 },
+      { src: "/images/ai-projects/temankereta-2026-12-g2.jpg", w: 2000, h: 1250 },
+    ],
+    imageAlt: "Teman Kereta app screens: home, trip alarm, live train positions, map and Tanya Teman",
+  },
+  {
+    id: "waw",
+    name: "Waw",
+    group: "own",
+    status: "Live",
+    tagline: "For the thing you keep putting off",
+    description:
+      "Say or type what needs doing and Waw turns it into tasks with a first step that takes five minutes. It also reads photos of bills and letters for their due dates, then reminds you on WhatsApp or by email.",
+    points: [
+      "Works by voice, and answers aloud",
+      "Interface in English, Indonesian and 22 Indian languages",
+      "Runs on Sarvam's AI models",
+    ],
+    url: "https://waw.ai.id",
+    urlLabel: "waw.ai.id",
+    image: { src: "/images/ai-projects/waw-2026-12.jpg", w: 2000, h: 1250 },
+    gallery: [
+      { src: "/images/ai-projects/waw-2026-12-g1.jpg", w: 2000, h: 1250 },
+      { src: "/images/ai-projects/waw-2026-12-g2.jpg", w: 2000, h: 1250 },
+    ],
+    imageAlt: "Waw: landing page, the Today page and the tools",
+  },
+  {
+    id: "duacincin-code",
+    name: "DuaCincin Code",
+    group: "own",
+    status: "On npm",
+    tagline: "A coding agent for the terminal, in Indonesian",
+    description:
+      "Describe a task and it reads, edits and runs code in your project. Claude Code, Codex and Antigravity can be picked from the same model list, next to your own API keys. Based on OpenCode, with its own interface, provider sign-in and web console.",
+    points: [
+      "Installs with npm install -g duacincin-code",
+      "A build mode, and a plan mode that drafts the plan first",
+      "Credit and usage limits in one place",
+    ],
+    url: "https://www.npmjs.com/package/duacincin-code",
+    urlLabel: "npm",
+    image: { src: "/images/ai-projects/duacincin-code-2026-12.jpg", w: 2000, h: 1250 },
+    gallery: [
+      { src: "/images/ai-projects/duacincin-code-2026-12-g1.jpg", w: 2000, h: 1250 },
+      { src: "/images/ai-projects/duacincin-code-2026-12-g2.jpg", w: 2000, h: 1250 },
+    ],
+    imageAlt: "DuaCincin Code in the terminal: home screen, model list and a finished task",
+    imageNote: "The real app, recorded with sample models and a sample task.",
   },
   {
     id: "patungan",
@@ -165,15 +210,20 @@ export const projects: Project[] = [
     status: "Live",
     tagline: "Wedding vendor marketplace",
     description:
-      "Couples can compare verified vendors, chat with them and book, all in one place. Payments are held in escrow and released to the vendor after the event.",
+      "Couples can compare verified vendors, chat with them and book, all in one place. Payments go through DuaCincin, which holds back 10% until the couple confirms the event is done.",
+    points: [
+      "Kirana, an AI assistant that finds vendors and splits the budget",
+      "Budget planner by category",
+    ],
     url: "https://duacincin.id",
     urlLabel: "duacincin.id",
-    image: { src: "/images/ai-projects/duacincin-2026-11.jpg", w: 2000, h: 1250 },
+    image: { src: "/images/ai-projects/duacincin-2026-12.jpg", w: 2000, h: 1250 },
     gallery: [
-      { src: "/images/ai-projects/duacincin-2026-11-g1.jpg", w: 2000, h: 1250 },
-      { src: "/images/ai-projects/duacincin-2026-11-g2.jpg", w: 2000, h: 1250 },
+      { src: "/images/ai-projects/duacincin-2026-12-g1.jpg", w: 2000, h: 1250 },
+      { src: "/images/ai-projects/duacincin-2026-12-g2.jpg", w: 2000, h: 1250 },
+      { src: "/images/ai-projects/duacincin-2026-12-g3.jpg", w: 2000, h: 1250 },
     ],
-    imageAlt: "DuaCincin marketplace landing page",
+    imageAlt: "DuaCincin marketplace: home page, vendor list, budget planner and Kirana",
   },
   {
     id: "duacincin-invitation",

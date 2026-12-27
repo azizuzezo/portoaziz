@@ -32,7 +32,7 @@ export function CaseStudy() {
               <ShotGallery
                 images={[c.image, ...c.gallery]}
                 alt={c.imageAlt}
-                label={c.urlLabel}
+                label="Internal tool"
                 sizes="(min-width: 1312px) 1216px, 100vw"
               />
               <p className="mt-2 text-xs text-muted">{c.imageNote}</p>

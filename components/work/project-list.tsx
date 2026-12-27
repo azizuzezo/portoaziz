@@ -6,7 +6,6 @@ import { cn } from "@/lib/utils";
 
 function ProjectRow({ p, n, flip }: { p: Project; n: number; flip: boolean }) {
   const skor = p.group === "skor";
-  const signIn = p.urlLabel?.includes("sign-in required");
   return (
     <Reveal
       as="article"
@@ -24,7 +23,7 @@ function ProjectRow({ p, n, flip }: { p: Project; n: number; flip: boolean }) {
         <ShotGallery
           images={[p.image, ...(p.gallery ?? [])]}
           alt={p.imageAlt}
-          label={p.urlLabel?.replace(" (sign-in required)", "") ?? "Internal tool"}
+          label={p.urlLabel ?? "Internal tool"}
           sizes="(min-width: 768px) 56vw, 100vw"
         />
         {p.imageNote && <p className="mt-2 text-xs text-muted">{p.imageNote}</p>}
@@ -54,14 +53,14 @@ function ProjectRow({ p, n, flip }: { p: Project; n: number; flip: boolean }) {
             <dd className="font-medium">{skor ? "Skor Technologies" : "My own product"}</dd>
           </div>
         </dl>
-        {p.url && !signIn && (
+        {p.url && (
           <a
             href={p.url}
             target="_blank"
             rel="noopener noreferrer"
             className="group mt-6 inline-flex min-h-11 items-center gap-1.5 rounded-full border border-ink/15 px-5 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
           >
-            {p.urlLabel === "Google Play" ? "Get it on Google Play" : `Visit ${p.urlLabel}`}
+            {p.urlLabel === "Google Play" || p.urlLabel === "npm" ? `Get it on ${p.urlLabel}` : `Visit ${p.urlLabel}`}
             {/* Only external links carry the arrow. */}
             <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />
             <span className="sr-only">(opens in a new tab)</span>
